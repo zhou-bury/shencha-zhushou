@@ -7,3 +7,5 @@
 ## 使用
 
 双击 `启动.bat`，浏览器会自动打开 http://localhost:8000/ 。只需 Windows 自带的 PowerShell，无需安装其他依赖；端口被占用时，把 `启动.bat` 里的 `-Port 8000` 改成其他端口。
+
+上传地址：青岛市崂山区好美智谷TOWNGAS ZHOUHANG
